@@ -1,0 +1,77 @@
+[
+    {
+        "id": "25-14130",
+        "name": "Mary Grace",
+        "program": "Bsit",
+        "grades": [
+            1.5,
+            1.75,
+            1.25,
+            1.75
+        ],
+        "subjects": [
+            "Diffcal",
+            "Integral",
+            "Pathfit ",
+            "Comprog"
+        ]
+    },
+    {
+        "id": "24-14130",
+        "name": "Diane",
+        "program": "Bsit",
+        "grades": [
+            1.25,
+            1.75,
+            2.0
+        ],
+        "subjects": [
+            "Comprog",
+            "DSA",
+            "Art App"
+        ]
+    },
+    {
+        "id": "12-34567",
+        "name": "hoon",
+        "program": "BSIT",
+        "grades": [
+            1.76,
+            1.25
+        ],
+        "subjects": [
+            "STS",
+            "diffcal"
+        ]
+    },
+    {
+        "id": "25-12345",
+        "name": "Mary Grace Diane Tamayo",
+        "program": "BSIT",
+        "subjects": [
+            "Diffcal",
+            "AdvCP",
+            "Integral"
+        ],
+        "grades": [
+            1.0,
+            1.0,
+            2.75
+        ]
+    },
+    {
+        "id": "24-68910",
+        "name": "Grace",
+        "program": "BSIT",
+        "subjects": [
+            "Art App",
+            "Pathfit",
+            "Diffcal"
+        ],
+        "grades": [
+            3.0,
+            3.0,
+            5.0
+        ]
+    }
+]
